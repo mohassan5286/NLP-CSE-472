@@ -67,5 +67,5 @@ Implementation of core evaluation metrics purely in NumPy to compare with `sklea
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/OmarHani4306/nlp-foundations-lab.git](https://github.com/OmarHani4306/nlp-foundations-lab.git)
-   cd nlp-foundations-lab
+   git clone https://github.com/mohassan5286/NLP-CSE-472.git
+   cd "NLP-CSE-472/Assignment 1"
